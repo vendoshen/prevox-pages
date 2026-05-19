@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prevox 隱私政策</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --indigo: #5B5BD6;
+    --indigo-light: #EEEDFE;
+    --indigo-dark: #3730a3;
+    --purple: #8B5CF6;
+    --text: #111;
+    --text-mid: #444;
+    --text-soft: #888;
+    --text-faint: #aaa;
+    --border: #e8e8e8;
+    --bg: #f5f5f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: #f0f0f5;
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--indigo) 0%, var(--purple) 100%);
+    padding: 56px 24px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -20px;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .hero-icon {
+    width: 64px; height: 64px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 30px;
+    margin: 0 auto 16px;
+    backdrop-filter: blur(4px);
+  }
+  .hero-title {
+    font-size: 26px; font-weight: 700; color: white;
+    margin-bottom: 8px; letter-spacing: -0.3px;
+  }
+  .hero-date {
+    font-size: 13px; color: rgba(255,255,255,0.75);
+  }
+
+  /* Content */
+  .content {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+  }
+
+  .section {
+    background: white;
+    border-radius: 16px;
+    padding: 22px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+
+  .section-title {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 15px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--indigo-light);
+  }
+  .section-num {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--indigo); color: white;
+    font-size: 12px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .item-list { display: flex; flex-direction: column; gap: 10px; }
+  .item-row { display: flex; gap: 10px; align-items: flex-start; }
+  .item-n {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--indigo-light); color: var(--indigo);
+    font-size: 11px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; margin-top: 1px;
+  }
+  .item-text { font-size: 14px; color: var(--text-mid); line-height: 1.7; flex: 1; }
+
+  .dot-list { display: flex; flex-direction: column; gap: 10px; }
+  .dot-row { display: flex; gap: 10px; align-items: flex-start; }
+  .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--indigo); flex-shrink: 0; margin-top: 7px;
+  }
+  .dot-text { font-size: 14px; color: var(--text-mid); line-height: 1.7; flex: 1; }
+
+  .para { font-size: 14px; color: var(--text-mid); line-height: 1.8; }
+
+  .contact-card {
+    background: var(--indigo-light);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .contact-card p {
+    font-size: 13px; color: var(--indigo-dark);
+    margin-bottom: 12px; line-height: 1.7;
+  }
+  .contact-row {
+    display: flex; align-items: center; gap: 12px;
+    background: white; border-radius: 10px; padding: 12px 14px;
+  }
+  .contact-icon {
+    width: 36px; height: 36px; border-radius: 9px;
+    background: var(--indigo-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0;
+  }
+  .contact-email { font-size: 14px; color: var(--indigo); font-weight: 600; }
+  .contact-reply { font-size: 12px; color: var(--text-soft); margin-top: 2px; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: 12px; color: var(--text-faint);
+    line-height: 2;
+  }
+  footer a { color: var(--indigo); text-decoration: none; }
+
+  @media (max-width: 480px) {
+    .hero { padding: 48px 20px 36px; }
+    .hero-title { font-size: 22px; }
+    .content { padding: 24px 16px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-icon">🔒</div>
+  <div class="hero-title">Prevox 隱私政策</div>
+  <div class="hero-date">最後更新：2026年4月・依中華民國個人資料保護法訂定</div>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <div class="section-title">
+      <div class="section-num">一</div>資料使用目的
+    </div>
+    <div class="item-list">
+      <div class="item-row">
+        <div class="item-n">1</div>
+        <div class="item-text">提供平台核心功能（投票／討論／排行榜等）</div>
+      </div>
+      <div class="item-row">
+        <div class="item-n">2</div>
+        <div class="item-text">AI技術支援投票真實性</div>
+      </div>
+      <div class="item-row">
+        <div class="item-n">3</div>
+        <div class="item-text">匿名化統計分析，改善平台服務品質</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">
+      <div class="section-num">二</div>資料保護措施
+    </div>
+    <div class="dot-list">
+      <div class="dot-row">
+        <div class="dot"></div>
+        <div class="dot-text">所有個人資料存放於台灣境內伺服器</div>
+      </div>
+      <div class="dot-row">
+        <div class="dot"></div>
+        <div class="dot-text">採用加密技術保護資料安全</div>
+      </div>
+      <div class="dot-row">
+        <div class="dot"></div>
+        <div class="dot-text">不將個人識別資料出售或提供予第三方</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">
+      <div class="section-num">三</div>Cookie 與追蹤技術
+    </div>
+    <p class="para">本平台使用 Firebase 技術記錄使用行為，以提供更好的服務體驗，不用於廣告追蹤或出售予第三方。</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">
+      <div class="section-num">四</div>聯繫我們
+    </div>
+    <div class="contact-card">
+      <p>如對本隱私政策有任何疑問，歡迎透過以下方式聯繫我們：</p>
+      <div class="contact-row">
+        <div class="contact-icon">📧</div>
+        <div>
+          <div class="contact-email">vendoshen@gmail.com</div>
+          <div class="contact-reply">5個工作天內回覆</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Prevox. All rights reserved.<br>
+  本政策依中華民國個人資料保護法訂定<br>
+  <a href="https://vendoshen.github.io/prevox/terms.html">服務條款</a> ・ <a href="https://vendoshen.github.io/prevox/support.html">支援頁面</a>
+</footer>
+
+</body>
+</html>
