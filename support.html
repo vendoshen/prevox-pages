@@ -51,7 +51,7 @@
     margin: 0 auto 16px;
   }
   .hero-title { font-size: 26px; font-weight: 700; color: white; margin-bottom: 8px; }
-  .hero-sub { font-size: 13px; color: rgba(255,255,255,0.78); line-height: 1.7; }
+  .hero-sub { font-size: 14px; color: rgba(255,255,255,0.78); line-height: 1.7; }
 
   .content {
     max-width: 680px;
@@ -68,7 +68,7 @@
   }
 
   .card-title {
-    font-size: 15px; font-weight: 700; color: var(--text);
+    font-size: 18px; font-weight: 700; color: var(--text);
     margin-bottom: 14px;
     display: flex; align-items: center; gap: 8px;
   }
@@ -86,9 +86,10 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 22px; flex-shrink: 0;
   }
-  .contact-label { font-size: 11px; color: var(--indigo-dark); margin-bottom: 3px; }
-  .contact-val { font-size: 15px; font-weight: 600; color: var(--indigo); }
-  .contact-note { font-size: 12px; color: var(--text-soft); margin-top: 3px; }
+  .contact-label { font-size: 14px; color: var(--indigo-dark); margin-bottom: 3px; }
+  .contact-row > div:last-child { min-width: 0; }
+  .contact-val { overflow-wrap: anywhere; font-size: 16px; font-weight: 600; color: var(--indigo); }
+  .contact-note { font-size: 14px; color: var(--text-soft); margin-top: 3px; }
 
   .time-row {
     display: flex; align-items: center; gap: 14px;
@@ -102,18 +103,18 @@
     display: flex; align-items: center; justify-content: center;
     font-size: 22px; flex-shrink: 0;
   }
-  .time-label { font-size: 11px; color: #3B6D11; margin-bottom: 3px; }
-  .time-val { font-size: 15px; font-weight: 600; color: #166534; }
-  .time-note { font-size: 12px; color: #4B7B2D; margin-top: 3px; }
+  .time-label { font-size: 14px; color: #3B6D11; margin-bottom: 3px; }
+  .time-val { font-size: 16px; font-weight: 600; color: #166534; }
+  .time-note { font-size: 14px; color: #4B7B2D; margin-top: 3px; }
 
   .faq-item {
     border-bottom: 1px solid #f0f0f0;
     padding: 14px 0;
   }
   .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
-  .faq-q { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 6px; display: flex; gap: 8px; }
+  .faq-q { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; display: flex; gap: 8px; }
   .faq-q-mark { color: var(--indigo); flex-shrink: 0; }
-  .faq-a { font-size: 13px; color: var(--text-mid); line-height: 1.7; padding-left: 20px; }
+  .faq-a { font-size: 16px; color: var(--text-mid); line-height: 1.7; padding-left: 20px; }
 
   .links-row { display: flex; gap: 10px; flex-wrap: wrap; }
   .link-chip {
@@ -122,7 +123,7 @@
     background: var(--indigo-light);
     color: var(--indigo);
     border-radius: 20px;
-    font-size: 13px; font-weight: 500;
+    font-size: 14px; font-weight: 500;
     text-decoration: none;
     transition: background 0.2s;
   }
@@ -131,7 +132,7 @@
   footer {
     text-align: center;
     padding: 24px 20px 40px;
-    font-size: 12px; color: var(--text-faint);
+    font-size: 14px; color: var(--text-faint);
     line-height: 2;
   }
   footer a { color: var(--indigo); text-decoration: none; }
